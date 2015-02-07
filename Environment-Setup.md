@@ -1,0 +1,26 @@
+
+Mac OS
+======
+Install the GCC ARM toolchain (v4.9) (based on [Pixhawk instructions](https://pixhawk.org/dev/toolchain_installation_mac)):
+
+```bash
+brew tap PX4/homebrew-px4
+brew update
+brew install genromfs
+brew install kconfig-frontends
+brew install gcc-arm-none-eabi-49
+```
+
+Verify installation:
+
+```bash
+arm-none-eabi-gcc --version
+```
+
+Install [Tup](http://gittup.org/tup/):
+
+```bash
+brew install tup
+```
+
+Install stlink per [these instructions](https://github.com/texane/stlink/wiki).
