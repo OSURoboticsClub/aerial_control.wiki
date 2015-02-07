@@ -1,3 +1,16 @@
+Arch Linux
+==========
+Install the arm-none-eabi-gcc toolchain and Tup:
+
+```bash
+pacman -S arm-none-eabi-gcc tup
+```
+
+Install stlink:
+
+```bash
+pacman -S stlink
+```
 
 Mac OS
 ======
