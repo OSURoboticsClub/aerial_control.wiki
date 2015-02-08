@@ -39,3 +39,5 @@ brew install tup
 ```
 
 Install stlink per [these instructions](https://github.com/texane/stlink/wiki). This is the programmer.
+
+You are now ready to follow the build instructions in the firmware readme.
