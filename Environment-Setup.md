@@ -14,6 +14,8 @@ pacman -S stlink
 
 Mac OS
 ======
+This assumes you already have [HomeBrew](http://brew.sh/) and [MacPorts](https://www.macports.org/) installed.
+
 Install the GCC ARM toolchain (v4.9) (based on [Pixhawk instructions](https://pixhawk.org/dev/toolchain_installation_mac)):
 
 ```bash
@@ -30,10 +32,10 @@ Verify installation:
 arm-none-eabi-gcc --version
 ```
 
-Install [Tup](http://gittup.org/tup/):
+Install [Tup](http://gittup.org/tup/), the build system:
 
 ```bash
 brew install tup
 ```
 
-Install stlink per [these instructions](https://github.com/texane/stlink/wiki).
+Install stlink per [these instructions](https://github.com/texane/stlink/wiki). This is the programmer.
