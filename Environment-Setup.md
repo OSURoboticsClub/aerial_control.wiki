@@ -1,5 +1,7 @@
 Arch Linux
 ==========
+If you use Arch, you shouldn't need directions, but:
+
 Install the arm-none-eabi-gcc toolchain and Tup:
 
 ```bash
