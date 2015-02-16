@@ -1,19 +1,3 @@
-Arch Linux
-==========
-If you use Arch, you shouldn't need directions, but:
-
-Install the arm-none-eabi-gcc toolchain and Tup:
-
-```bash
-pacman -S arm-none-eabi-gcc tup
-```
-
-Install stlink:
-
-```bash
-pacman -S stlink
-```
-
 Mac OS
 ======
 This assumes you already have [HomeBrew](http://brew.sh/) and [MacPorts](https://www.macports.org/) installed.
@@ -43,3 +27,20 @@ brew install tup
 Install stlink per [these instructions](https://github.com/texane/stlink/wiki). This is the programmer.
 
 You are now ready to follow the build instructions in the firmware readme.
+
+
+Arch Linux
+==========
+If you use Arch, you shouldn't need directions, but:
+
+Install the arm-none-eabi-gcc toolchain and Tup:
+
+```bash
+pacman -S arm-none-eabi-gcc tup
+```
+
+Install stlink:
+
+```bash
+pacman -S stlink
+```
