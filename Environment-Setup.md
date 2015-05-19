@@ -9,8 +9,9 @@ brew tap PX4/homebrew-px4
 brew update
 brew install genromfs
 brew install kconfig-frontends
-brew install gcc-arm-none-eabi-49
+~~brew install gcc-arm-none-eabi-49~~
 ```
+As of March 2015, the latest version of gcc-arm-none-eabi breaks the compilation. Instead, install the last version from 2014 from [here](https://launchpad.net/gcc-arm-embedded/4.9/4.9-2014-q4-major). Unzip this to your /usr/local/.
 
 Verify installation:
 
